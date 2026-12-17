@@ -12,7 +12,7 @@ To download a file, simply click the corresponding link. If you encounter any is
 
 | Application | Version | Download |
 |---|---|---|
-| **CukCuk Mobile POS** | R145.0.0.5 | [Download](https://github.com/CukCuk-US/CukCuk-Core-PH/releases/download/R145/Sales_PHV2_145_0_0_5.apk) |
+| **CukCuk Mobile POS** | R145.0.0.5 | [Download](https://github.com/CukCuk-US/CukCuk-Core-PH/releases/download/R145/Sales_PHV2_R145_0_0_5.apk) |
 
 
 ### Old Versions
